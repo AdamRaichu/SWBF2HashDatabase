@@ -1154,7 +1154,6 @@ Attacker
 AttackerRoundWins
 AttackersInside
 AttackersOwn1
-AttackersOwn1SequenceStartTime
 AttackersOwn2
 AttackersOwn3
 AttackersOwn4
@@ -8278,6 +8277,7 @@ OnCharacterHit
 OnCheckoutSuccess
 OnCheckpointLoaded
 OnChinCannonActivated
+OnCleanupDone
 OnCleanupFinished
 OnCleanupStart
 OnClick
@@ -8831,6 +8831,7 @@ OOB_ShipLightPhase2_Team1_Soldiers
 OOB_ShipLightPhase2_Team2_Soldiers
 OOB_Soldiers_Team1
 OOB_Soldiers_Team1A
+OOB_Soldiers_Team1ACleanup
 OOB_Soldiers_Team1B
 OOB_Soldiers_Team1C
 OOB_Soldiers_Team2
