@@ -1,3 +1,3 @@
 Total hashes: 44227
-Successfully unhashed: 13220 (29.89%)
-Unsolved: 31007 (70.11%)
+Successfully unhashed: 13222 (29.90%)
+Unsolved: 31005 (70.10%)

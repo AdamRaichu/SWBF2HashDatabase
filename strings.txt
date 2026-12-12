@@ -8321,6 +8321,7 @@ OnDamage
 OnDamageCollisionAvoidanceAdjustmentLerpMaxAge
 OnDamaged
 OnDamageTaken
+OnDamageTakenZone
 OnDeactivate
 OnDeactivated
 OnDeactivation
@@ -13681,6 +13682,7 @@ Zone4
 Zone5
 Zone6
 Zone7
+ZoneAlpha
 ZonePropertyIdsRefreshRates
 Zones
 ZonesLocked
