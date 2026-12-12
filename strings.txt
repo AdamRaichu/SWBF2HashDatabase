@@ -168,7 +168,6 @@ AbilityUpgradeIdData
 AbilityUpgrades
 AbilityUpgrades().size
 Abort
-AbortSpawnInvisibilityInputsPrimaryObjective
 AbortWhenAlerted
 AbortWhenAlertedScenarioAwardCoopData3
 AbortWhenTimedOut
@@ -302,7 +301,6 @@ AiKills
 aim
 Aim
 AimActivateBlendValue
-AimActivateBlendValueDetonationTimeVariation
 AimAssistConeAngleFar
 AimAssistConeAngleNear
 AimAtLastHitPosition
@@ -366,7 +364,6 @@ AIWaypointsShapeData2
 AIWaypointsShapeData3
 AIWaypointsShapeData4
 AIWaypointsShapeData5
-ajN
 Alert
 AlertColor
 Alerted
@@ -377,7 +374,6 @@ AlignValueCaptureProgress3A
 alive
 Alive
 AliveCount
-aliveMaxKillCountModifier
 AliveNumberOfEnemyVehicleAPs
 AliveSoldierCount
 AliveThresholdTrigger
@@ -401,8 +397,6 @@ AllowMissileLock
 AllowMoreInteractors
 AllowMoveOutsideCombatArea
 AllowObjectiveMoveOutsideCombatArea
-AllowObjectiveMoveOutsideCombatAreaQQs
-AllowObjectiveMoveOutsideCombatAreaQRP
 AllowOccupant
 AllowRandomPathSpread
 AllowReset
@@ -443,7 +437,6 @@ AltLineOpacity
 AlwaysEnabled
 AlwaysShow
 AlwaysSpawnSoldiersInVehiclesLockAmount
-AM-
 ammo
 Ammo
 Amount
@@ -457,8 +450,6 @@ AnchorTransform
 And
 angle
 Angle
-AngleFadeMaxp20
-AngleFadeMaxp23
 AngleInDegrees
 AngleIsFullScreen
 AngleMultiplier
@@ -469,10 +460,8 @@ AngularVelocityOut
 Anim
 Animatable
 Animatable01
-Animatable12
 Animatable1p
 Animatable1P
-Animatable32
 Animatable3P
 AnimatableEntities
 AnimatableEntity
@@ -742,7 +731,6 @@ AP_TargetTrackerFieldOfViewDegrees
 AP_TX130 Health_PvE
 AP_UnStuckVehicleActionsTriggerTimeSeconds
 AP_UseSwordAttackingAbilitiesFromMeters
-AP_UseSwordAttackingAbilitiesFromMetersAIWaypointsShapeData2
 AP_VehicleAimNoiseScale_Coop
 AP_VehicleAimNoiseScale_Expert_Mode8
 AP_VehicleAimNoiseScale_Normal_Mode8
@@ -756,7 +744,6 @@ AP_Vehicles_MaxCount_Team1_OVERRIDE
 AP_Vehicles_MaxCount_Team2
 AP_Vehicles_MaxCount_Team2_OVERRIDE
 AP_VehicleSpawnProbability_Coop
-AP_VehicleSpawnProbability_CoopCorvus_Landed
 AP_VehicleSpawnProbability_Mode8
 AP_VehicleUseCharacterThrottle
 AP_Waves_ForceSpawnTime_Attack_Phase1
@@ -1383,7 +1370,6 @@ BF03
 BF04
 BF05
 BFD_RELOC_IA64_LTV64LSB
-BFD_RELOC_IA64_LTV64LSBMovingPosition
 BGAlpha
 BGVisible
 BiasSkyVisibilitytimeLimit
@@ -1704,7 +1690,6 @@ CanEquip
 CanEquipLeft
 CanEquipMiddle
 CanEquipRight
-CanHeroSpawnOnForceServersideAiDamage
 CanHitTargetTransform
 CanInspect
 CanInteract
@@ -2955,7 +2940,6 @@ deploy
 Deploy
 Deploy Turret
 DeployGadget
-DeployGadgetArcade_BS_Solo_L_4_3
 DeployGadgetDefend_Phase4_Enemy_HeroVehicleCount_FEL
 deployObjectiveADisarmed
 DeploySoldiers
@@ -3732,7 +3716,6 @@ ExplosionDamageModifier
 ExplosionDamageMultiplier
 ExplosionDamageMultiplierOnlineItemType_Crystals
 ExplosionDelayTime
-ExplosionOffsetTransformEnableRelativeFollowTransformYaw
 Explosions
 Explosions_Large
 ExposureCompensation
@@ -3819,7 +3802,6 @@ FastSpawnExit
 FastSpawnManager
 FastSpawnManagerFloat3
 FastSpawnPlayer
-FBE
 FEL_ATTE_Hitpoints
 Fighter
 Fill
@@ -4758,7 +4740,6 @@ HasControllable
 HasControllableSpawned
 Hasd=h/i
 HasData
-HasDataInput(IN) Profile1P/3P
 HasE
 HasEntity
 HasFACIAL_LOD1_L_LipLowerOuterInner.q
@@ -4918,7 +4899,6 @@ Hero_Leia_MaxCount
 Hero_Luke_MaxCount
 Hero_Maul_MaxCount
 Hero_ObiWan_MaxCount
-Hero_ObiWan_MaxCountOnRightFootPlant
 Hero_Phasma_MaxCount
 Hero_Rey_MaxCount
 Hero_Rey_MaxCountgp_vehicle_xwing_t65_EnabledAtStage
@@ -5102,7 +5082,6 @@ hwGroundTransform
 HyperspeedCine
 HyperspeedCineFinalShot
 i
-i(
 Icon
 IconAlpha
 IconAttacker
@@ -5484,7 +5463,6 @@ InputCanInteractArcade_BS_Solo_L_6_2
 InputCanPlayDeathStinger
 InputCanPlayEventStinger
 InputCanPlayPhaseChange
-InputCanPlayPhaseChangeShowWidget
 InputCanStartStateLoop
 InputCanStartStateLoopThisStarfighterTransform
 InputCanStartSwell
@@ -6028,7 +6006,6 @@ InputUI_AIDifficultyHasStunEffect
 InputUI_PlayerTeam
 InputUI_SolopToggleAIVehicles
 InputUseHealthResolution
-InputUseHealthResolutionInputModifiers
 InputUseMeleeChargeConnectTsfm
 InputUseSecondProgress
 inputValue
@@ -6950,7 +6927,6 @@ LatestDeath
 Latitude
 LauncherAimNoise
 lB
-lBDelayFrames
 lD
 LeaveCombatArea
 LeaveGroup
@@ -7128,7 +7104,6 @@ List0
 List1
 List2
 ListenerAngularVelocity
-ListenerAngularVelocityInputLocalPlayerSpawned
 ListensToButton
 ListensToMouse
 ListenToDeviceType
@@ -7959,7 +7934,6 @@ NextStageObjectiveStartIndex
 Night
 NKr
 nMessages
-nO
 NoAbilities
 NoClustersDestroyed
 NoClustersDestroyedSelectShowPopup
@@ -8062,9 +8036,6 @@ nw
 o
 O
 O 2K
-O(
-O(0
-O5
 OB/
 OBBData
 OBBs
@@ -8317,7 +8288,6 @@ OnClickCenter
 OnClickPurchase
 OnClientEnabled
 OnClientFakeCollisionInfo-Array
-OnClientPlayerInputRecorderEntityData-Array
 OnClose
 OnClosed
 OnClosedFinished
@@ -9563,7 +9533,9 @@ PhaseHealth
 PhaseLabel
 PhaseNumber
 PhaseObjectiveA
+PhaseObjectiveACompleted
 PhaseObjectiveB
+PhaseObjectiveBCompleted
 PhaseProgress
 PhaseProgressFloat
 PhaseProgression_Down
@@ -10884,7 +10856,6 @@ Set4
 Set5
 Set6
 SetAnimationLocalSpace
-SetAnimationLocalSpaceRewardInfo
 SetChannel
 SetCompleted
 SetCompletedThenLoadLevel
@@ -10911,6 +10882,7 @@ SetPickup
 SetPlayer
 SetPreGame
 Setprev
+SetReach
 SetRetreat
 SetScenarioIndex
 SetScenarioIndexAP
@@ -11389,7 +11361,6 @@ SpawnWaveBuddy
 SpawnWaveInfo
 SpawnWavesEnabled
 SpawnWeapon
-SpawnWeaponLofReactionTimeS
 Special
 SpecialCost
 SpecialIdTeam1
@@ -12976,7 +12947,6 @@ UpdateEnabled
 UpdateKillswitch
 UpdateMissionIndex
 UpdateOnce
-UpdateOnPropertyChangePlayOnCreation
 UpdateOrder
 UpdateOutput
 UpdatePlayerPos
